@@ -47,9 +47,9 @@ dev = [
 latex-image-purger = "latex_purger.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/NanoLab/latex-image-purger"
-Repository = "https://github.com/NanoLab/latex-image-purger"
-Issues = "https://github.com/NanoLab/latex-image-purger/issues"
+Homepage = "https://github.com/tomasrojasc/Latex-Image-Purger"
+Repository = "https://github.com/tomasrojasc/Latex-Image-Purger"
+Issues = "https://github.com/tomasrojasc/Latex-Image-Purger/issues"
 
 [build-system]
 requires = ["hatchling"]
